@@ -166,4 +166,5 @@ Este repositório evolui o **DIO Agent** para atuar como um **mentor de ciberseg
 
 ### Evidências (Prints)
 
-- *Adicione aqui os prints da análise do `app.py` (antes e depois da correção) e das perguntas de contexto feitas pelo agente.*
+- <img width="1353" height="970" alt="Captura de tela 2026-12-17 232053" src="https://github.com/user-attachments/assets/68884e39-181b-4b21-a286-d0659dc2cf7d" />
+
